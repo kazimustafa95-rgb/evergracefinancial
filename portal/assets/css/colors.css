@@ -1,0 +1,68 @@
+.page-wrapper .page-wrapper-inner {
+  background-color: #fdf3e7;
+}
+.page-wrapper-img{
+  background: #f9efe3;
+  box-shadow: none;
+}
+.page-title-box .page-title {
+    color: #212529;
+}
+
+.sidebar-user .text-light {
+    color: #212529 !important;
+}
+
+.sidebar-user a {
+    background-color: rgb(0 0 0 / 20%);
+}
+
+.breadcrumb a {
+    color: #a8abb7;
+}
+
+li.breadcrumb-item.active {
+    color: #212529;
+}
+
+.left-sidenav {
+    background: #fffbf7;
+}
+
+.card-body {
+    background: #fffbf7;
+}
+
+.fro_profile .card-body {
+    background: #f9efe3;
+}
+
+.card-body.bg-gradient2, .card-body.bg-gradient1 {
+    background: #fdf3e7;
+}
+
+.card-body.bg-gradient2 .text-white, .card-body.bg-gradient1 .text-white {
+    color: #212529 !important;
+}
+
+.card-icon {
+    color: #fffbf7;
+    opacity: 1;
+}
+a.page-link {
+    background: #fdf3e7;
+}
+
+.page-item.disabled .page-link, .navbar-custom {
+    background: #fdf3e7;
+}
+
+.pagination .page-item.active .page-link {
+    background: #fffbf7;
+    color: #212529;
+    border-color: #dee2e6;
+}
+
+.profile-nav .nav .nav-link.active {
+    background: #f9efe3;
+}

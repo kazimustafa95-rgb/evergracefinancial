@@ -1,0 +1,68 @@
+2025-11-27T21:32:07+00:00 [ENTER create_fund_raise_request]
+Array
+(
+    [_POST] => Array
+        (
+            [type] => create_fund_raise_request
+            [fund_raise_title] => test
+            [Zipcode] => 1234
+            [state] => Wyoming
+            [who_are_fundraisers_for] => Someone Else
+            [selectedCategory] => medical
+            [selectedItems] => ["Other"]
+            [billAmounts] => {"Other":{"amount":1500}}
+            [gallery] => [{"id":"0da51ec2bfe39a74","url":"assets/images/0da51ec2bfe39a74_image_1.jpg?t=1764278146","filename":"0da51ec2bfe39a74_image_1.jpg","name":"image_1.jpg","edited":true,"updatedAt":1764278145381}]
+            [editorValue] => <p>Share with donors the reason you’re starting a fundraiser and the events that led up to it.Share with donors the reason you’re starting a fundraiser and the events that led up to it.</p>
+            [youtube_vide_link] => 
+            [Organization] => Array
+                (
+                    [0] => 
+                    [1] => Test Org
+                )
+
+        )
+
+    [_SESSION] => Array
+        (
+            [user] => Array
+                (
+                    [id] => 80
+                    [fname] => Mustafa
+                    [lname] => Kazi
+                    [email] => kazi.mustafa95@gmail.com
+                    [password] => 123456
+                    [status] => 1
+                    [image] => AV_69261dce318153.26939493.png
+                    [Bio] => Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                    [createDate] => 2024-05-01
+                    [verify_code] => 
+                    [IsVerify] => Yes
+                    [failed_attempts] => 0
+                    [lock_until] => 
+                    [role] => user
+                    [ex4] => 
+                    [address] => test
+                    [city] => test
+                    [zip] => test
+                    [country] => test
+                    [phone] => 123456789
+                    [role_id] => 10
+                    [health] => safe
+                    [reason] => 
+                    [reset_token] => 819d913c47f29559deedc81c5c87b5bb73c1e84f40f36a91d429a2f2754429d4
+                    [reset_token_expiry] => 2025-08-29 16:21:06
+                    [visibility] => 0
+                    [u_type] => Fundraiser
+                    [dob] => 2025-07-30
+                )
+
+        )
+
+)
+
+
+2025-11-27T21:32:07+00:00 [EXCEPTION]
+trim(): Argument #1 ($string) must be of type string, array given
+#0 /home/u648135259/domains/evergracefinancial.com/public_html/inc/functions.php(326): trim()
+#1 {main}
+
